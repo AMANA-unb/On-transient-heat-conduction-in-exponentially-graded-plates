@@ -1,0 +1,221 @@
+{
+  "purpose": "Independent finite-volume verification of Table 1 temperatures",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "parameters": {
+    "Lambda": 2.0,
+    "xi": 0.25,
+    "dimensionless_step": 0.010625,
+    "physical_step_seconds": 1,
+    "capacity_model": "constant C"
+  },
+  "spatial_scheme": "Node-centred finite volumes with exact exponential face coefficients and centred two-point fluxes; prescribed Dirichlet values 0 and 1.",
+  "temporal_scheme": "The three stated scalar propagators applied to the independently assembled symmetric tridiagonal FV matrix after steady-state lifting.",
+  "reference": {
+    "method": "Continuous Bessel spectrum with Brent roots and analytic D prime",
+    "modes": 64,
+    "arithmetic": "float64"
+  },
+  "finite_volume": {
+    "uniform_intervals": 8192,
+    "interior_unknowns": 8191,
+    "retained_matrix_modes": 64,
+    "eig_solver": "scipy.linalg.eigh_tridiagonal, LAPACK stebz, tol=1e-19 on dx^2 A_h",
+    "omitted_eigenvalue_lower_bound": 41702.00971139624,
+    "log10_tail_bounds_at_earliest_sample": {
+      "backward_euler": -24.664505026543292,
+      "exact_time": -1922.478579781316,
+      "pade_2_3": -19.88350189155327
+    },
+    "tail_bounds_scope": "Matrix-mode truncation only; not rounding or eigensolver errors."
+  },
+  "max_absolute_difference": 1.6207878927865238e-09,
+  "number_of_values": 18,
+  "all_18_temperatures_match_8dp": true,
+  "validation_scope": "Temperatures at the six reported times only. Does not independently resolve the much smaller high-precision Pad\u00e9 relative errors.",
+  "values": [
+    {
+      "time_seconds": 10,
+      "method": "backward_euler",
+      "continuous_spectral": 0.3914629742043536,
+      "finite_volume": 0.3914629725835657,
+      "absolute_difference": 1.6207878927865238e-09,
+      "reference_8dp": "0.39146297",
+      "finite_volume_8dp": "0.39146297",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 10,
+      "method": "exact_time",
+      "continuous_spectral": 0.40933282728064996,
+      "finite_volume": 0.40933282570767526,
+      "absolute_difference": 1.5729746949411094e-09,
+      "reference_8dp": "0.40933283",
+      "finite_volume_8dp": "0.40933283",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 10,
+      "method": "pade_2_3",
+      "continuous_spectral": 0.40933281224771945,
+      "finite_volume": 0.4093328106747495,
+      "absolute_difference": 1.5729699209821035e-09,
+      "reference_8dp": "0.40933281",
+      "finite_volume_8dp": "0.40933281",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 20,
+      "method": "backward_euler",
+      "continuous_spectral": 0.4496901442199334,
+      "finite_volume": 0.44969014392382683,
+      "absolute_difference": 2.9610658369705334e-10,
+      "reference_8dp": "0.44969014",
+      "finite_volume_8dp": "0.44969014",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 20,
+      "method": "exact_time",
+      "continuous_spectral": 0.4523018966559452,
+      "finite_volume": 0.452301896459392,
+      "absolute_difference": 1.9655321814582294e-10,
+      "reference_8dp": "0.45230190",
+      "finite_volume_8dp": "0.45230190",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 20,
+      "method": "pade_2_3",
+      "continuous_spectral": 0.4523018930545288,
+      "finite_volume": 0.45230189285797556,
+      "absolute_difference": 1.9655321814582294e-10,
+      "reference_8dp": "0.45230189",
+      "finite_volume_8dp": "0.45230189",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 30,
+      "method": "backward_euler",
+      "continuous_spectral": 0.4546035012101245,
+      "finite_volume": 0.45460350117224857,
+      "absolute_difference": 3.787592461890199e-11,
+      "reference_8dp": "0.45460350",
+      "finite_volume_8dp": "0.45460350",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 30,
+      "method": "exact_time",
+      "continuous_spectral": 0.45488857809693467,
+      "finite_volume": 0.45488857807898997,
+      "absolute_difference": 1.79447012804701e-11,
+      "reference_8dp": "0.45488858",
+      "finite_volume_8dp": "0.45488858",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 30,
+      "method": "pade_2_3",
+      "continuous_spectral": 0.4548885777717347,
+      "finite_volume": 0.45488857775379005,
+      "absolute_difference": 1.7944645769318868e-11,
+      "reference_8dp": "0.45488858",
+      "finite_volume_8dp": "0.45488858",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 40,
+      "method": "backward_euler",
+      "continuous_spectral": 0.4550163610384142,
+      "finite_volume": 0.4550163610341404,
+      "absolute_difference": 4.27380353329454e-12,
+      "reference_8dp": "0.45501636",
+      "finite_volume_8dp": "0.45501636",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 40,
+      "method": "exact_time",
+      "continuous_spectral": 0.45504426354247174,
+      "finite_volume": 0.4550442635410237,
+      "absolute_difference": 1.4480638910185917e-12,
+      "reference_8dp": "0.45504426",
+      "finite_volume_8dp": "0.45504426",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 40,
+      "method": "pade_2_3",
+      "continuous_spectral": 0.45504426351637456,
+      "finite_volume": 0.45504426351492644,
+      "absolute_difference": 1.448119402169823e-12,
+      "reference_8dp": "0.45504426",
+      "finite_volume_8dp": "0.45504426",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 50,
+      "method": "backward_euler",
+      "continuous_spectral": 0.4550510516492993,
+      "finite_volume": 0.4550510516488485,
+      "absolute_difference": 4.508060591490448e-13,
+      "reference_8dp": "0.45505105",
+      "finite_volume_8dp": "0.45505105",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 50,
+      "method": "exact_time",
+      "continuous_spectral": 0.45505363383286096,
+      "finite_volume": 0.4550536338327516,
+      "absolute_difference": 1.0935696792557792e-13,
+      "reference_8dp": "0.45505363",
+      "finite_volume_8dp": "0.45505363",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 50,
+      "method": "pade_2_3",
+      "continuous_spectral": 0.45505363383089753,
+      "finite_volume": 0.45505363383078823,
+      "absolute_difference": 1.0930145677434666e-13,
+      "reference_8dp": "0.45505363",
+      "finite_volume_8dp": "0.45505363",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 60,
+      "method": "backward_euler",
+      "continuous_spectral": 0.45505396653241365,
+      "finite_volume": 0.45505396653236807,
+      "absolute_difference": 4.5574655160862676e-14,
+      "reference_8dp": "0.45505397",
+      "finite_volume_8dp": "0.45505397",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 60,
+      "method": "exact_time",
+      "continuous_spectral": 0.4550541978055667,
+      "finite_volume": 0.45505419780555884,
+      "absolute_difference": 7.882583474838611e-15,
+      "reference_8dp": "0.45505420",
+      "finite_volume_8dp": "0.45505420",
+      "same_8dp": true
+    },
+    {
+      "time_seconds": 60,
+      "method": "pade_2_3",
+      "continuous_spectral": 0.45505419780542494,
+      "finite_volume": 0.455054197805417,
+      "absolute_difference": 7.93809462606987e-15,
+      "reference_8dp": "0.45505420",
+      "finite_volume_8dp": "0.45505420",
+      "same_8dp": true
+    }
+  ]
+}

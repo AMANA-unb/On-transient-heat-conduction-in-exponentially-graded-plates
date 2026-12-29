@@ -1,0 +1,1057 @@
+{
+  "purpose": "Estimated spatial maxima and modal-convergence checks for Figure 2b",
+  "parameters": {
+    "Lambda": 2.0,
+    "h": "17/1600",
+    "physical_step_seconds": 1,
+    "grid_points": 1001,
+    "base_modes": 1024,
+    "comparison_modes": [
+      512,
+      1024,
+      2048
+    ],
+    "comparison_seconds": [
+      1,
+      10,
+      60
+    ]
+  },
+  "arithmetic": {
+    "spatial": "IEEE float64 (scipy Bessel functions and Brent roots)",
+    "temporal_first_modes": 32,
+    "temporal_decimal_digits": 60,
+    "temporal_remaining_modes": "IEEE float64"
+  },
+  "maximum_algorithm": "all grid-local absolute maxima; bounded scalar optimisation over adjacent grid points; xatol=1e-13",
+  "software": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "mpmath": "1.3.0"
+  },
+  "first_eigenvalues": [
+    26.449821268229687,
+    100.74400671495438,
+    224.29451501364113,
+    397.2148987225183
+  ],
+  "all_60_steps_1024_modes": {
+    "1": {
+      "pade01": {
+        "xi": 0.8117440900578864,
+        "maximum_absolute_error": 0.1345059931869576,
+        "signed_error": -0.1345059931869576,
+        "grid_candidates": 2,
+        "difference_from_2048": -8.979548216103694e-10
+      },
+      "pade23": {
+        "xi": 0.9359174026943597,
+        "maximum_absolute_error": 0.038575344042585155,
+        "signed_error": -0.038575344042585155,
+        "grid_candidates": 5,
+        "difference_from_2048": 1.3224326494976069e-09
+      }
+    },
+    "2": {
+      "pade01": {
+        "xi": 0.6950045663633018,
+        "maximum_absolute_error": 0.07575446862809786,
+        "signed_error": -0.07575446862809786,
+        "grid_candidates": 2
+      },
+      "pade23": {
+        "xi": 0.9223277808225562,
+        "maximum_absolute_error": 0.00208372088444434,
+        "signed_error": -0.00208372088444434,
+        "grid_candidates": 5
+      }
+    },
+    "3": {
+      "pade01": {
+        "xi": 0.6088192118105183,
+        "maximum_absolute_error": 0.05359760049944471,
+        "signed_error": -0.05359760049944471,
+        "grid_candidates": 2
+      },
+      "pade23": {
+        "xi": 0.914114350269247,
+        "maximum_absolute_error": 0.00011958036496837574,
+        "signed_error": -0.00011958036496837574,
+        "grid_candidates": 5
+      }
+    },
+    "4": {
+      "pade01": {
+        "xi": 0.5344569104680928,
+        "maximum_absolute_error": 0.04267822577227376,
+        "signed_error": -0.04267822577227376,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.9023270676781462,
+        "maximum_absolute_error": 8.168401655301668e-06,
+        "signed_error": -8.168401655301668e-06,
+        "grid_candidates": 3
+      }
+    },
+    "5": {
+      "pade01": {
+        "xi": 0.46698858669643095,
+        "maximum_absolute_error": 0.03669588458639701,
+        "signed_error": -0.03669588458639701,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.6129716474178957,
+        "maximum_absolute_error": 1.8545752379500231e-06,
+        "signed_error": -1.8545752379500231e-06,
+        "grid_candidates": 2
+      }
+    },
+    "6": {
+      "pade01": {
+        "xi": 0.41369833921268157,
+        "maximum_absolute_error": 0.032701698921521825,
+        "signed_error": -0.032701698921521825,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.1650799411793205,
+        "maximum_absolute_error": 7.736165350218562e-07,
+        "signed_error": 7.736165350218562e-07,
+        "grid_candidates": 2
+      }
+    },
+    "7": {
+      "pade01": {
+        "xi": 0.37952587456346726,
+        "maximum_absolute_error": 0.02918851426525868,
+        "signed_error": -0.02918851426525868,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.6116660640592928,
+        "maximum_absolute_error": 3.024106574343162e-07,
+        "signed_error": -3.024106574343162e-07,
+        "grid_candidates": 2
+      }
+    },
+    "8": {
+      "pade01": {
+        "xi": 0.36009806163287794,
+        "maximum_absolute_error": 0.025709671892407658,
+        "signed_error": -0.025709671892407658,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.59734364917064,
+        "maximum_absolute_error": 1.3443257553878764e-07,
+        "signed_error": -1.3443257553878764e-07,
+        "grid_candidates": 2
+      }
+    },
+    "9": {
+      "pade01": {
+        "xi": 0.3493730200838541,
+        "maximum_absolute_error": 0.02230145900637981,
+        "signed_error": -0.02230145900637981,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.5700977694255753,
+        "maximum_absolute_error": 6.65609951425536e-08,
+        "signed_error": -6.65609951425536e-08,
+        "grid_candidates": 2
+      }
+    },
+    "10": {
+      "pade01": {
+        "xi": 0.3434202897374233,
+        "maximum_absolute_error": 0.0190888762526486,
+        "signed_error": -0.0190888762526486,
+        "grid_candidates": 1,
+        "difference_from_2048": 0.0
+      },
+      "pade23": {
+        "xi": 0.5228327344055773,
+        "maximum_absolute_error": 3.8887518625327085e-08,
+        "signed_error": -3.8887518625327085e-08,
+        "grid_candidates": 2,
+        "difference_from_2048": 0.0
+      }
+    },
+    "11": {
+      "pade01": {
+        "xi": 0.3400761267798047,
+        "maximum_absolute_error": 0.016162117883087523,
+        "signed_error": -0.016162117883087523,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.4573700839321741,
+        "maximum_absolute_error": 2.723249111675744e-08,
+        "signed_error": -2.723249111675744e-08,
+        "grid_candidates": 1
+      }
+    },
+    "12": {
+      "pade01": {
+        "xi": 0.33817627615762635,
+        "maximum_absolute_error": 0.01356356001289604,
+        "signed_error": -0.01356356001289604,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3978355131689357,
+        "maximum_absolute_error": 2.1467970626901738e-08,
+        "signed_error": -2.1467970626901738e-08,
+        "grid_candidates": 1
+      }
+    },
+    "13": {
+      "pade01": {
+        "xi": 0.33708704301093956,
+        "maximum_absolute_error": 0.011300262871724124,
+        "signed_error": -0.011300262871724124,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.36379714261929175,
+        "maximum_absolute_error": 1.7536557684797952e-08,
+        "signed_error": -1.7536557684797952e-08,
+        "grid_candidates": 1
+      }
+    },
+    "14": {
+      "pade01": {
+        "xi": 0.3364578945376961,
+        "maximum_absolute_error": 0.009357529432479063,
+        "signed_error": -0.009357529432479063,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3481608063125612,
+        "maximum_absolute_error": 1.4320411183447787e-08,
+        "signed_error": -1.4320411183447787e-08,
+        "grid_candidates": 1
+      }
+    },
+    "15": {
+      "pade01": {
+        "xi": 0.33609226134918563,
+        "maximum_absolute_error": 0.007708863272325179,
+        "signed_error": -0.007708863272325179,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.34122245536931994,
+        "maximum_absolute_error": 1.1618827708685376e-08,
+        "signed_error": -1.1618827708685376e-08,
+        "grid_candidates": 1
+      }
+    },
+    "16": {
+      "pade01": {
+        "xi": 0.33587865230037844,
+        "maximum_absolute_error": 0.006322493699385652,
+        "signed_error": -0.006322493699385652,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3381226359937062,
+        "maximum_absolute_error": 9.37167819304518e-09,
+        "signed_error": -9.37167819304518e-09,
+        "grid_candidates": 1
+      }
+    },
+    "17": {
+      "pade01": {
+        "xi": 0.3357533096164074,
+        "maximum_absolute_error": 0.005165413268797248,
+        "signed_error": -0.005165413268797248,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33672686164219245,
+        "maximum_absolute_error": 7.523530514255314e-09,
+        "signed_error": -7.523530514255314e-09,
+        "grid_candidates": 1
+      }
+    },
+    "18": {
+      "pade01": {
+        "xi": 0.335679465041988,
+        "maximum_absolute_error": 0.004205750602626026,
+        "signed_error": -0.004205750602626026,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33609557344779245,
+        "maximum_absolute_error": 6.016542572652985e-09,
+        "signed_error": -6.016542572652985e-09,
+        "grid_candidates": 1
+      }
+    },
+    "19": {
+      "pade01": {
+        "xi": 0.3356357986696682,
+        "maximum_absolute_error": 0.0034140641577451404,
+        "signed_error": -0.0034140641577451404,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33580941624613986,
+        "maximum_absolute_error": 4.7956561108121216e-09,
+        "signed_error": -4.7956561108121216e-09,
+        "grid_candidates": 1
+      }
+    },
+    "20": {
+      "pade01": {
+        "xi": 0.33560990483718683,
+        "maximum_absolute_error": 0.0027639506779207805,
+        "signed_error": -0.0027639506779207805,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33567956503917684,
+        "maximum_absolute_error": 3.811593969085234e-09,
+        "signed_error": -3.811593969085234e-09,
+        "grid_candidates": 1
+      }
+    },
+    "21": {
+      "pade01": {
+        "xi": 0.33559450320675427,
+        "maximum_absolute_error": 0.0022322284743901562,
+        "signed_error": -0.0022322284743901562,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3356206161711261,
+        "maximum_absolute_error": 3.021766279879562e-09,
+        "signed_error": -3.021766279879562e-09,
+        "grid_candidates": 1
+      }
+    },
+    "22": {
+      "pade01": {
+        "xi": 0.3355853124462773,
+        "maximum_absolute_error": 0.0017988662849329597,
+        "signed_error": -0.0017988662849329597,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355938408921579,
+        "maximum_absolute_error": 2.390128945142868e-09,
+        "signed_error": -2.390128945142868e-09,
+        "grid_candidates": 1
+      }
+    },
+    "23": {
+      "pade01": {
+        "xi": 0.33557983310433626,
+        "maximum_absolute_error": 0.0014467690555329702,
+        "signed_error": -0.0014467690555329702,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33558168363363183,
+        "maximum_absolute_error": 1.886600667053096e-09,
+        "signed_error": -1.886600667053096e-09,
+        "grid_candidates": 1
+      }
+    },
+    "24": {
+      "pade01": {
+        "xi": 0.33557654421904487,
+        "maximum_absolute_error": 0.0011614924243766428,
+        "signed_error": -0.0011614924243766428,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355761686207503,
+        "maximum_absolute_error": 1.4863300578605917e-09,
+        "signed_error": -1.4863300578605917e-09,
+        "grid_candidates": 1
+      }
+    },
+    "25": {
+      "pade01": {
+        "xi": 0.3355745647965938,
+        "maximum_absolute_error": 0.0009309312748191043,
+        "signed_error": -0.0009309312748191043,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355736566355086,
+        "maximum_absolute_error": 1.1689479134126018e-09,
+        "signed_error": -1.1689479134126018e-09,
+        "grid_candidates": 1
+      }
+    },
+    "26": {
+      "pade01": {
+        "xi": 0.3355733734658646,
+        "maximum_absolute_error": 0.0007450101078851598,
+        "signed_error": -0.0007450101078851598,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355725181095755,
+        "maximum_absolute_error": 9.178660286916498e-10,
+        "signed_error": -9.178660286916498e-10,
+        "grid_candidates": 1
+      }
+    },
+    "27": {
+      "pade01": {
+        "xi": 0.3355726625342779,
+        "maximum_absolute_error": 0.0005953913052420996,
+        "signed_error": -0.0005953913052420996,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557200453422786,
+        "maximum_absolute_error": 7.196483885093834e-10,
+        "signed_error": -7.196483885093834e-10,
+        "grid_candidates": 1
+      }
+    },
+    "28": {
+      "pade01": {
+        "xi": 0.33557222738110526,
+        "maximum_absolute_error": 0.00047520970187674545,
+        "signed_error": -0.00047520970187674545,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355717696911013,
+        "maximum_absolute_error": 5.634627361218716e-10,
+        "signed_error": -5.634627361218716e-10,
+        "grid_candidates": 1
+      }
+    },
+    "29": {
+      "pade01": {
+        "xi": 0.3355719759630135,
+        "maximum_absolute_error": 0.0003788369722917975,
+        "signed_error": -0.0003788369722917975,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557165862439586,
+        "maximum_absolute_error": 4.406113805704149e-10,
+        "signed_error": -4.406113805704149e-10,
+        "grid_candidates": 1
+      }
+    },
+    "30": {
+      "pade01": {
+        "xi": 0.3355718117638889,
+        "maximum_absolute_error": 0.00030167627147960086,
+        "signed_error": -0.00030167627147960086,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557161145655345,
+        "maximum_absolute_error": 3.441355169839025e-10,
+        "signed_error": -3.441355169839025e-10,
+        "grid_candidates": 1
+      }
+    },
+    "31": {
+      "pade01": {
+        "xi": 0.3355717177255703,
+        "maximum_absolute_error": 0.00023998575428052545,
+        "signed_error": -0.00023998575428052545,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557158917709096,
+        "maximum_absolute_error": 2.6848526715383363e-10,
+        "signed_error": -2.6848526715383363e-10,
+        "grid_candidates": 1
+      }
+    },
+    "32": {
+      "pade01": {
+        "xi": 0.3355716611049851,
+        "maximum_absolute_error": 0.00019072860479007786,
+        "signed_error": -0.00019072860479007786,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.335571578517319,
+        "maximum_absolute_error": 2.0924701147910907e-10,
+        "signed_error": -2.0924701147910907e-10,
+        "grid_candidates": 1
+      }
+    },
+    "33": {
+      "pade01": {
+        "xi": 0.3355716294662961,
+        "maximum_absolute_error": 0.00015144675273541083,
+        "signed_error": -0.00015144675273541083,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557157894394307,
+        "maximum_absolute_error": 1.6291975356755144e-10,
+        "signed_error": -1.6291975356755144e-10,
+        "grid_candidates": 1
+      }
+    },
+    "34": {
+      "pade01": {
+        "xi": 0.33557160373303685,
+        "maximum_absolute_error": 0.0001201553387118577,
+        "signed_error": -0.0001201553387118577,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.335571571251487,
+        "maximum_absolute_error": 1.267328612337837e-10,
+        "signed_error": -1.267328612337837e-10,
+        "grid_candidates": 1
+      }
+    },
+    "35": {
+      "pade01": {
+        "xi": 0.33557159036853007,
+        "maximum_absolute_error": 9.525508089300652e-05,
+        "signed_error": -9.525508089300652e-05,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.335571571942764,
+        "maximum_absolute_error": 9.849833410382324e-11,
+        "signed_error": -9.849833410382324e-11,
+        "grid_candidates": 1
+      }
+    },
+    "36": {
+      "pade01": {
+        "xi": 0.3355715813218894,
+        "maximum_absolute_error": 7.545990262688614e-05,
+        "signed_error": -7.545990262688614e-05,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557157105924157,
+        "maximum_absolute_error": 7.649162015184392e-11,
+        "signed_error": -7.649162015184392e-11,
+        "grid_candidates": 1
+      }
+    },
+    "37": {
+      "pade01": {
+        "xi": 0.3355715822522925,
+        "maximum_absolute_error": 5.973744427612012e-05,
+        "signed_error": -5.973744427612012e-05,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557157594983245,
+        "maximum_absolute_error": 5.935585987432855e-11,
+        "signed_error": -5.935585987432855e-11,
+        "grid_candidates": 1
+      }
+    },
+    "38": {
+      "pade01": {
+        "xi": 0.3355715682655556,
+        "maximum_absolute_error": 4.726036602644854e-05,
+        "signed_error": -4.726036602644854e-05,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.335571570098663,
+        "maximum_absolute_error": 4.602523252488691e-11,
+        "signed_error": -4.602523252488691e-11,
+        "grid_candidates": 1
+      }
+    },
+    "39": {
+      "pade01": {
+        "xi": 0.3355715778102115,
+        "maximum_absolute_error": 3.73666279357302e-05,
+        "signed_error": -3.73666279357302e-05,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355715657251676,
+        "maximum_absolute_error": 3.566379210713296e-11,
+        "signed_error": -3.566379210713296e-11,
+        "grid_candidates": 1
+      }
+    },
+    "40": {
+      "pade01": {
+        "xi": 0.33557156760237167,
+        "maximum_absolute_error": 2.9527195750801345e-05,
+        "signed_error": -2.9527195750801345e-05,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557157083845957,
+        "maximum_absolute_error": 2.7616804251923737e-11,
+        "signed_error": -2.7616804251923737e-11,
+        "grid_candidates": 1
+      }
+    },
+    "41": {
+      "pade01": {
+        "xi": 0.33557157108606295,
+        "maximum_absolute_error": 2.3319858979630804e-05,
+        "signed_error": -2.3319858979630804e-05,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355715753382721,
+        "maximum_absolute_error": 2.1372129886580314e-11,
+        "signed_error": -2.1372129886580314e-11,
+        "grid_candidates": 1
+      }
+    },
+    "42": {
+      "pade01": {
+        "xi": 0.3355715760918421,
+        "maximum_absolute_error": 1.8408058553860088e-05,
+        "signed_error": -1.8408058553860088e-05,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557157456155495,
+        "maximum_absolute_error": 1.6529653749499923e-11,
+        "signed_error": -1.6529653749499923e-11,
+        "grid_candidates": 1
+      }
+    },
+    "43": {
+      "pade01": {
+        "xi": 0.33557157512041913,
+        "maximum_absolute_error": 1.4523804950913307e-05,
+        "signed_error": -1.4523804950913307e-05,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557156495352014,
+        "maximum_absolute_error": 1.2777133703894683e-11,
+        "signed_error": -1.2777133703894683e-11,
+        "grid_candidates": 1
+      }
+    },
+    "44": {
+      "pade01": {
+        "xi": 0.33557157015239936,
+        "maximum_absolute_error": 1.1453925215853665e-05,
+        "signed_error": -1.1453925215853665e-05,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557156340521604,
+        "maximum_absolute_error": 9.871159699337617e-12,
+        "signed_error": -9.871159699337617e-12,
+        "grid_candidates": 1
+      }
+    },
+    "45": {
+      "pade01": {
+        "xi": 0.33557157044310626,
+        "maximum_absolute_error": 9.029011122868495e-06,
+        "signed_error": -9.029011122868495e-06,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355715747996133,
+        "maximum_absolute_error": 7.622168288659989e-12,
+        "signed_error": -7.622168288659989e-12,
+        "grid_candidates": 1
+      }
+    },
+    "46": {
+      "pade01": {
+        "xi": 0.335571570637667,
+        "maximum_absolute_error": 7.114553314336583e-06,
+        "signed_error": -7.114553314336583e-06,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557156985375725,
+        "maximum_absolute_error": 5.882668408866384e-12,
+        "signed_error": -5.882668408866384e-12,
+        "grid_candidates": 1
+      }
+    },
+    "47": {
+      "pade01": {
+        "xi": 0.33557156570166313,
+        "maximum_absolute_error": 5.603840305973954e-06,
+        "signed_error": -5.603840305973954e-06,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355715642646507,
+        "maximum_absolute_error": 4.5380044046211644e-12,
+        "signed_error": -4.5380044046211644e-12,
+        "grid_candidates": 1
+      }
+    },
+    "48": {
+      "pade01": {
+        "xi": 0.33557156519480974,
+        "maximum_absolute_error": 4.412279310746112e-06,
+        "signed_error": -4.412279310746112e-06,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355715715366244,
+        "maximum_absolute_error": 3.499119788640863e-12,
+        "signed_error": -3.499119788640863e-12,
+        "grid_candidates": 1
+      }
+    },
+    "49": {
+      "pade01": {
+        "xi": 0.3355715750913343,
+        "maximum_absolute_error": 3.472860280797803e-06,
+        "signed_error": -3.472860280797803e-06,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557156530007465,
+        "maximum_absolute_error": 2.696895824172044e-12,
+        "signed_error": -2.696895824172044e-12,
+        "grid_candidates": 1
+      }
+    },
+    "50": {
+      "pade01": {
+        "xi": 0.3355715661508644,
+        "maximum_absolute_error": 2.7325375235617602e-06,
+        "signed_error": -2.7325375235617602e-06,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557157486655176,
+        "maximum_absolute_error": 2.0777276195599305e-12,
+        "signed_error": -2.0777276195599305e-12,
+        "grid_candidates": 1
+      }
+    },
+    "51": {
+      "pade01": {
+        "xi": 0.33557157000176835,
+        "maximum_absolute_error": 2.1493465871693228e-06,
+        "signed_error": -2.1493465871693228e-06,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355715649379353,
+        "maximum_absolute_error": 1.6000711787161908e-12,
+        "signed_error": -1.6000711787161908e-12,
+        "grid_candidates": 1
+      }
+    },
+    "52": {
+      "pade01": {
+        "xi": 0.33557156963914053,
+        "maximum_absolute_error": 1.6901094513660552e-06,
+        "signed_error": -1.6901094513660552e-06,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355715698642589,
+        "maximum_absolute_error": 1.2317511826191378e-12,
+        "signed_error": -1.2317511826191378e-12,
+        "grid_candidates": 1
+      }
+    },
+    "53": {
+      "pade01": {
+        "xi": 0.33557157022619155,
+        "maximum_absolute_error": 1.3286097880171482e-06,
+        "signed_error": -1.3286097880171482e-06,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355715740737629,
+        "maximum_absolute_error": 9.478640058793113e-13,
+        "signed_error": -9.478640058793113e-13,
+        "grid_candidates": 1
+      }
+    },
+    "54": {
+      "pade01": {
+        "xi": 0.33557156633822705,
+        "maximum_absolute_error": 1.0441433415028115e-06,
+        "signed_error": -1.0441433415028115e-06,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557156593558474,
+        "maximum_absolute_error": 7.291459028059606e-13,
+        "signed_error": -7.291459028059606e-13,
+        "grid_candidates": 1
+      }
+    },
+    "55": {
+      "pade01": {
+        "xi": 0.335571566039892,
+        "maximum_absolute_error": 8.203673067936638e-07,
+        "signed_error": -8.203673067936638e-07,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355715696473825,
+        "maximum_absolute_error": 5.607043007472179e-13,
+        "signed_error": -5.607043007472179e-13,
+        "grid_candidates": 1
+      }
+    },
+    "56": {
+      "pade01": {
+        "xi": 0.33557156608416255,
+        "maximum_absolute_error": 6.443877707198854e-07,
+        "signed_error": -6.443877707198854e-07,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355715658555919,
+        "maximum_absolute_error": 4.310322273163755e-13,
+        "signed_error": -4.310322273163755e-13,
+        "grid_candidates": 1
+      }
+    },
+    "57": {
+      "pade01": {
+        "xi": 0.33557156549839345,
+        "maximum_absolute_error": 5.060365082037519e-07,
+        "signed_error": -5.060365082037519e-07,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355715751240894,
+        "maximum_absolute_error": 3.312432896739281e-13,
+        "signed_error": -3.312432896739281e-13,
+        "grid_candidates": 1
+      }
+    },
+    "58": {
+      "pade01": {
+        "xi": 0.3355715743656211,
+        "maximum_absolute_error": 3.972982489520381e-07,
+        "signed_error": -3.972982489520381e-07,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.3355715743122737,
+        "maximum_absolute_error": 2.5447829410452577e-13,
+        "signed_error": -2.5447829410452577e-13,
+        "grid_candidates": 1
+      }
+    },
+    "59": {
+      "pade01": {
+        "xi": 0.33557157419843336,
+        "maximum_absolute_error": 3.1185740985421977e-07,
+        "signed_error": -3.1185740985421977e-07,
+        "grid_candidates": 1
+      },
+      "pade23": {
+        "xi": 0.33557157623195577,
+        "maximum_absolute_error": 1.9544532231717135e-13,
+        "signed_error": -1.9544532231717135e-13,
+        "grid_candidates": 1
+      }
+    },
+    "60": {
+      "pade01": {
+        "xi": 0.33557157612056315,
+        "maximum_absolute_error": 2.447395988442669e-07,
+        "signed_error": -2.447395988442669e-07,
+        "grid_candidates": 1,
+        "difference_from_2048": 0.0
+      },
+      "pade23": {
+        "xi": 0.3355715691574319,
+        "maximum_absolute_error": 1.5006348818636974e-13,
+        "signed_error": -1.5006348818636974e-13,
+        "grid_candidates": 1,
+        "difference_from_2048": 0.0
+      }
+    }
+  },
+  "truncation_comparisons": {
+    "1": {
+      "pade01": {
+        "512": {
+          "xi": 0.8117479615331923,
+          "maximum_absolute_error": 0.13450595298778328,
+          "signed_error": -0.13450595298778328,
+          "grid_candidates": 2,
+          "difference_from_2048": -4.1097129144240796e-08
+        },
+        "1024": {
+          "xi": 0.8117440900578864,
+          "maximum_absolute_error": 0.1345059931869576,
+          "signed_error": -0.1345059931869576,
+          "grid_candidates": 2,
+          "difference_from_2048": -8.979548216103694e-10
+        },
+        "2048": {
+          "xi": 0.8117415343036295,
+          "maximum_absolute_error": 0.13450599408491243,
+          "signed_error": -0.13450599408491243,
+          "grid_candidates": 2,
+          "difference_from_2048": 0.0
+        },
+        "printed": 0.134506,
+        "1024_minus_printed": -6.81304238026037e-09
+      },
+      "pade23": {
+        "512": {
+          "xi": 0.9359369234786225,
+          "maximum_absolute_error": 0.03857503965738878,
+          "signed_error": -0.03857503965738878,
+          "grid_candidates": 11,
+          "difference_from_2048": -3.030627637248817e-07
+        },
+        "1024": {
+          "xi": 0.9359174026943597,
+          "maximum_absolute_error": 0.038575344042585155,
+          "signed_error": -0.038575344042585155,
+          "grid_candidates": 5,
+          "difference_from_2048": 1.3224326494976069e-09
+        },
+        "2048": {
+          "xi": 0.9359073846748561,
+          "maximum_absolute_error": 0.038575342720152506,
+          "signed_error": -0.038575342720152506,
+          "grid_candidates": 4,
+          "difference_from_2048": 0.0
+        },
+        "printed": 0.03857534,
+        "1024_minus_printed": 4.042585155517031e-09
+      }
+    },
+    "10": {
+      "pade01": {
+        "512": {
+          "xi": 0.3434202897374233,
+          "maximum_absolute_error": 0.0190888762526486,
+          "signed_error": -0.0190888762526486,
+          "grid_candidates": 1,
+          "difference_from_2048": 0.0
+        },
+        "1024": {
+          "xi": 0.3434202897374233,
+          "maximum_absolute_error": 0.0190888762526486,
+          "signed_error": -0.0190888762526486,
+          "grid_candidates": 1,
+          "difference_from_2048": 0.0
+        },
+        "2048": {
+          "xi": 0.3434202897374233,
+          "maximum_absolute_error": 0.0190888762526486,
+          "signed_error": -0.0190888762526486,
+          "grid_candidates": 1,
+          "difference_from_2048": 0.0
+        },
+        "printed": 0.01908888,
+        "1024_minus_printed": -3.7473513979369155e-09
+      },
+      "pade23": {
+        "512": {
+          "xi": 0.5228327344055773,
+          "maximum_absolute_error": 3.8887518625327085e-08,
+          "signed_error": -3.8887518625327085e-08,
+          "grid_candidates": 2,
+          "difference_from_2048": 0.0
+        },
+        "1024": {
+          "xi": 0.5228327344055773,
+          "maximum_absolute_error": 3.8887518625327085e-08,
+          "signed_error": -3.8887518625327085e-08,
+          "grid_candidates": 2,
+          "difference_from_2048": 0.0
+        },
+        "2048": {
+          "xi": 0.5228327344055773,
+          "maximum_absolute_error": 3.8887518625327085e-08,
+          "signed_error": -3.8887518625327085e-08,
+          "grid_candidates": 2,
+          "difference_from_2048": 0.0
+        },
+        "printed": 3.888752e-08,
+        "1024_minus_printed": -1.3746729179212657e-15
+      }
+    },
+    "60": {
+      "pade01": {
+        "512": {
+          "xi": 0.33557157612056315,
+          "maximum_absolute_error": 2.447395988442669e-07,
+          "signed_error": -2.447395988442669e-07,
+          "grid_candidates": 1,
+          "difference_from_2048": 0.0
+        },
+        "1024": {
+          "xi": 0.33557157612056315,
+          "maximum_absolute_error": 2.447395988442669e-07,
+          "signed_error": -2.447395988442669e-07,
+          "grid_candidates": 1,
+          "difference_from_2048": 0.0
+        },
+        "2048": {
+          "xi": 0.33557157612056315,
+          "maximum_absolute_error": 2.447395988442669e-07,
+          "signed_error": -2.447395988442669e-07,
+          "grid_candidates": 1,
+          "difference_from_2048": 0.0
+        },
+        "printed": 2.447396e-07,
+        "1024_minus_printed": -1.1557330990295052e-15
+      },
+      "pade23": {
+        "512": {
+          "xi": 0.3355715691574319,
+          "maximum_absolute_error": 1.5006348818636974e-13,
+          "signed_error": -1.5006348818636974e-13,
+          "grid_candidates": 1,
+          "difference_from_2048": 0.0
+        },
+        "1024": {
+          "xi": 0.3355715691574319,
+          "maximum_absolute_error": 1.5006348818636974e-13,
+          "signed_error": -1.5006348818636974e-13,
+          "grid_candidates": 1,
+          "difference_from_2048": 0.0
+        },
+        "2048": {
+          "xi": 0.3355715691574319,
+          "maximum_absolute_error": 1.5006348818636974e-13,
+          "signed_error": -1.5006348818636974e-13,
+          "grid_candidates": 1,
+          "difference_from_2048": 0.0
+        },
+        "printed": 1.500635e-13,
+        "1024_minus_printed": -1.1813630258451171e-20
+      }
+    }
+  },
+  "direct_high_precision_check": {
+    "seconds": 17,
+    "scheme": "pade23",
+    "modes": 20,
+    "decimal_digits": 60,
+    "xi": 0.33672686164219245,
+    "signed_error": "-0.0000000075235305142553106321392292973759067477820373275283",
+    "absolute_error": "0.0000000075235305142553106321392292973759067477820373275283",
+    "last_included_term": "-2.2725630522269963383e-30",
+    "omitted_tail_bound_from_equation_20": "4.0053137164724342406e-26"
+  },
+  "elapsed_seconds": 5.09426011100004,
+  "modal_convergence_passed": true
+}

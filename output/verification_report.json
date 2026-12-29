@@ -1,0 +1,327 @@
+{
+  "manuscript_title": "On transient heat conduction in exponentially graded plates",
+  "manuscript_snapshot_date": "2026-12-28",
+  "git_commit": null,
+  "passed": true,
+  "checks": [
+    {
+      "name": "Table 1 calculation",
+      "passed": true,
+      "observed": "18 temperatures and 12 errors reproduced",
+      "criterion": "All reported temperatures and errors agree after the prescribed rounding"
+    },
+    {
+      "name": "Table 1 mode counts",
+      "passed": true,
+      "observed": {
+        "pade01": 18,
+        "exact": 4,
+        "pade23": 32
+      },
+      "criterion": "Maximum retained counts: Euler 18; exact 4; Padé [2/3] 32"
+    },
+    {
+      "name": "Table 1 against archived manuscript data",
+      "passed": true,
+      "observed": "All seven rows agree",
+      "criterion": "Four decimal places; errors to three significant figures"
+    },
+    {
+      "name": "Finite volumes versus 40-digit spectrum",
+      "passed": true,
+      "observed": "maximum absolute difference 1.620787991e-09",
+      "criterion": "18 temperatures; difference below 1.7e-9"
+    },
+    {
+      "name": "Finite-volume display agreement",
+      "passed": true,
+      "observed": "18/18 match",
+      "criterion": "All 18 temperatures match to eight decimal places"
+    },
+    {
+      "name": "Figure 2 modal convergence",
+      "passed": true,
+      "observed": "512, 1024 and 2048 modes at 1, 10 and 60 s",
+      "criterion": "Three significant figures unchanged for both propagators"
+    },
+    {
+      "name": "Figure 2 archived plot data",
+      "passed": true,
+      "observed": "All 120 values agree with stored rounding",
+      "criterion": "Half a unit in the last stored digit; direct 60-digit value at 17 s"
+    },
+    {
+      "name": "Figure 3 profiles",
+      "passed": true,
+      "observed": "101 positions; maximum difference 4.9894e-10",
+      "criterion": "Stored nine-decimal values agree within rounding and 1e-12 floating-point allowance"
+    },
+    {
+      "name": "Figure 3 heating-time curves",
+      "passed": true,
+      "observed": "81 gradations; maximum difference 4.9793e-10 s",
+      "criterion": "Stored nine-decimal values agree within rounding and 1e-12 floating-point allowance"
+    },
+    {
+      "name": "Constant-diffusivity sign symmetry",
+      "passed": true,
+      "observed": "maximum absolute normalised difference 1.1671e-15",
+      "criterion": "theta/S unchanged under Lambda -> -Lambda at sampled positions and times"
+    },
+    {
+      "name": "Homogeneous limit",
+      "passed": true,
+      "observed": "maximum difference 0",
+      "criterion": "Both models coincide at Lambda=0"
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.10.8"
+  },
+  "elapsed_seconds": 19.302670833999855,
+  "details": {
+    "finite_volume_against_high_precision": [
+      {
+        "time_seconds": 10,
+        "method": "backward_euler",
+        "absolute_difference_from_40_digit_spectrum": "1.6207879910795467946351809568273E-9",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 10,
+        "method": "exact_time",
+        "absolute_difference_from_40_digit_spectrum": "1.5729747279264796999085061274842E-9",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 10,
+        "method": "pade_2_3",
+        "absolute_difference_from_40_digit_spectrum": "1.5729699508804147235517234794111E-9",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 20,
+        "method": "backward_euler",
+        "absolute_difference_from_40_digit_spectrum": "2.961065915625505076317398305323E-10",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 20,
+        "method": "exact_time",
+        "absolute_difference_from_40_digit_spectrum": "1.965531893448222907659993420828E-10",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 20,
+        "method": "pade_2_3",
+        "absolute_difference_from_40_digit_spectrum": "1.965531901412843264615423383444E-10",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 30,
+        "method": "backward_euler",
+        "absolute_difference_from_40_digit_spectrum": "3.78759030712191053249574006252E-11",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 30,
+        "method": "exact_time",
+        "absolute_difference_from_40_digit_spectrum": "1.79446612594063618768648951830E-11",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 30,
+        "method": "pade_2_3",
+        "absolute_difference_from_40_digit_spectrum": "1.79446431617148111847117675306E-11",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 40,
+        "method": "backward_euler",
+        "absolute_difference_from_40_digit_spectrum": "4.2737631731998381028574452105E-12",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 40,
+        "method": "exact_time",
+        "absolute_difference_from_40_digit_spectrum": "1.4480387387016275621974147161E-12",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 40,
+        "method": "pade_2_3",
+        "absolute_difference_from_40_digit_spectrum": "1.4480696620614471723091724949E-12",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 50,
+        "method": "backward_euler",
+        "absolute_difference_from_40_digit_spectrum": "4.507806116856943763889865566E-13",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 50,
+        "method": "exact_time",
+        "absolute_difference_from_40_digit_spectrum": "1.093106230077127724814276216E-13",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 50,
+        "method": "pade_2_3",
+        "absolute_difference_from_40_digit_spectrum": "1.092769886258097731930143876E-13",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 60,
+        "method": "backward_euler",
+        "absolute_difference_from_40_digit_spectrum": "4.55573984929872638052577820E-14",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 60,
+        "method": "exact_time",
+        "absolute_difference_from_40_digit_spectrum": "7.8825636361841676348301186E-15",
+        "same_8dp": true
+      },
+      {
+        "time_seconds": 60,
+        "method": "pade_2_3",
+        "absolute_difference_from_40_digit_spectrum": "7.9161038674778908980571710E-15",
+        "same_8dp": true
+      }
+    ],
+    "figure2_convergence": [
+      {
+        "time_seconds": 1,
+        "method": "pade01",
+        "rounded_3sf": {
+          "512": "0.135",
+          "1024": "0.135",
+          "2048": "0.135"
+        },
+        "passed": true
+      },
+      {
+        "time_seconds": 1,
+        "method": "pade23",
+        "rounded_3sf": {
+          "512": "0.0386",
+          "1024": "0.0386",
+          "2048": "0.0386"
+        },
+        "passed": true
+      },
+      {
+        "time_seconds": 10,
+        "method": "pade01",
+        "rounded_3sf": {
+          "512": "0.0191",
+          "1024": "0.0191",
+          "2048": "0.0191"
+        },
+        "passed": true
+      },
+      {
+        "time_seconds": 10,
+        "method": "pade23",
+        "rounded_3sf": {
+          "512": "3.89e-08",
+          "1024": "3.89e-08",
+          "2048": "3.89e-08"
+        },
+        "passed": true
+      },
+      {
+        "time_seconds": 60,
+        "method": "pade01",
+        "rounded_3sf": {
+          "512": "2.45e-07",
+          "1024": "2.45e-07",
+          "2048": "2.45e-07"
+        },
+        "passed": true
+      },
+      {
+        "time_seconds": 60,
+        "method": "pade23",
+        "rounded_3sf": {
+          "512": "1.5e-13",
+          "1024": "1.5e-13",
+          "2048": "1.5e-13"
+        },
+        "passed": true
+      }
+    ],
+    "figure2_plot_mismatches": [],
+    "figures": {
+      "files": {
+        "figure2_max_errors_csv": "figure2_max_errors.csv",
+        "figure3_profiles_csv": "figure3_profiles.csv",
+        "figure3_t90_csv": "figure3_t90.csv",
+        "figure1_png": "figure1.png",
+        "figure1_pdf": "figure1.pdf",
+        "figure2_png": "figure2.png",
+        "figure2_pdf": "figure2.pdf",
+        "figure3_png": "figure3.png",
+        "figure3_pdf": "figure3.pdf"
+      },
+      "figure2_verification_json": "verification_fig2.json",
+      "parameters": {
+        "length_m": 0.04,
+        "cold_edge_diffusivity_m2_s": 1.7e-05,
+        "time_scale_seconds": 94.11764705882354,
+        "figure3_modes": 128,
+        "profile_time_seconds": 10.0,
+        "profile_Lambda": 2.0,
+        "profile_spatial_points": 101,
+        "t90_spatial_coordinate": 0.25,
+        "t90_fraction_of_steady": 0.9,
+        "t90_gradation_points": 81,
+        "t90_gradation_step": 0.05
+      },
+      "checks": {
+        "benchmark_values_passed": true,
+        "quarter_plate_at_10_seconds": {
+          "constant_capacity": 0.40933282728064996,
+          "constant_diffusivity": 0.191290667696711,
+          "steady": 0.45505423392341127,
+          "constant_capacity_fraction_of_steady": 0.899525368111493,
+          "constant_diffusivity_fraction_of_steady": 0.4203689438233125
+        },
+        "t90_seconds": {
+          "constant_capacity_at_Lambda_minus2": 78.65862717916482,
+          "constant_capacity_at_Lambda_plus2": 10.016857443213253,
+          "constant_diffusivity_at_Lambda_minus2": 25.500210126717242,
+          "constant_diffusivity_at_Lambda_plus2": 25.500210126717242,
+          "homogeneous": 27.56510258421598,
+          "constant_capacity_minus2_to_plus2_ratio": 7.852625199578797
+        },
+        "maximum_constant_diffusivity_symmetry_error_s": 7.105427357601002e-15,
+        "homogeneous_models_identical": true
+      }
+    }
+  },
+  "source_sha256": {
+    "data/reference/figure2_manuscript.csv": "d46ba6a22a08851706a80edce1ab7670be520464a32fe48bbc89d8876e2844c5",
+    "data/reference/figure3_profiles_manuscript.csv": "28e38ed1884cd28460b71a4a95947964cf673df6e5c4c5f1b50e5b0fb22555ff",
+    "data/reference/figure3_t90_manuscript.csv": "c130563cd332d1ac64a6136d9134729a2530047fde08b0ca34502ccb5a78cfb5",
+    "data/reference/provenance.json": "ce407fc8b5f690de465eb283ba451fbe6c4dd1811ebda6cce2d37334e93bf73e",
+    "data/reference/table1_manuscript.csv": "113748071cb317b39530994fc01f8f1c3015255f661a078a3605aa6e828b2817",
+    "reproduce.py": "e84e4d98512e885bdbccf77b854c4c38f052beb1246021aea094fb6c24eac282",
+    "requirements.txt": "e8e6c18aa3a8df7db10b3ab564f8b431ab47464f55098e9f98b89d5211c4a7de",
+    "scripts/__init__.py": "27d2e4f508afa49088f4f6a71550246f8f64acfb1acf7bf98f0872ef92076d53",
+    "scripts/figures.py": "939d63155389c3c38bede92d40c429e0c1029f5ef78617e782b4ac53bc57924b",
+    "scripts/table1.py": "5dfda3ecad9f442e2a1703b9bc83ef6112abe78c27c82bb7fc20b4888071187b",
+    "scripts/verify_fig2.py": "70a1605b2a730c1a3933a034b7dac2be2e1cc4cc07936f7e0a2443101cd9dc9e",
+    "scripts/verify_finite_volume.py": "c438510e41ee482302e1b4e022fd55d220d4aea341ad3d8f546e4ddb86e2552e",
+    "src/graded_plate/__init__.py": "0968c471d9f8e3ce4f0e85517abbac568eb6112afe39268295af4d3453e481a1",
+    "src/graded_plate/high_precision.py": "2226f17e108fb5272ed8431dc2cf2483d4d5347e9742b0400431fe5cf91e9690",
+    "src/graded_plate/plots.py": "fab542580ac5c8f9703ab7f347bcb27379ae8c7184dcf1084de14504f0dd2b11",
+    "src/graded_plate/spectral.py": "0c7dc65fbaeebe79ad136c6c8298ec8929b242aa260d178f450558a5542efc15"
+  }
+}

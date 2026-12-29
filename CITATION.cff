@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, cite the accompanying manuscript and record the repository commit used."
+type: software
+title: "Reproducibility code for On transient heat conduction in exponentially graded plates"
+authors:
+  - family-names: "da Silva"
+    given-names: "Vinícius Coutinho"
+    orcid: "https://orcid.org/0009-0000-4355-5733"
+    affiliation: "Universidade de Brasília"
+  - family-names: "Lopes"
+    given-names: "André von Borries"
+    orcid: "https://orcid.org/0000-0001-9435-3664"
+    affiliation: "Universidade de Brasília"
+    email: "andre.lopes@unb.br"
+abstract: >-
+  Spectral calculations, temperature benchmarks and independent numerical
+  checks for transient heat conduction in exponentially graded plates under
+  constant volumetric heat capacity and constant thermal diffusivity.
+keywords:
+  - heat conduction
+  - functionally graded materials
+  - spectral methods
+  - Pade approximants
+  - reproducibility
+license: MIT
+
+repository-code: https://github.com/AMANA-unb/On-transient-heat-conduction-in-exponentially-graded-plates

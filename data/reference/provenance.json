@@ -1,0 +1,19 @@
+{
+  "manuscript_title": "On transient heat conduction in exponentially graded plates",
+  "manuscript_snapshot_date": "2026-12-28",
+  "extraction": "Numerical reference values transcribed/extracted from the authors' current manuscript; reference values are used only in verification, not as solver inputs.",
+  "source_sha256": {
+    "cas-sc-template.tex": "2cafaab37b21552b95d1076ca6e96fb906ce7fef4346471dfd6922b14faf5d78",
+    "fig-gradation.tex": "fd3c50400d6b55bd504560a55c20e4e66d9181c95225933f8e8b895a46cd81a3"
+  },
+  "literature_provenance": {
+    "wang": "Wang, Qin and Kang (2006), Table 1, Computational Mechanics 38, 51–60. doi:10.1007/s00466-005-0720-3.",
+    "sladek_via_wang": "The values attributed to Sladek et al. (2003) are the graphical estimates reproduced by Wang et al. (2006); they are not raw output from the Sladek solver."
+  },
+  "reference_table_precision": {
+    "temperatures": "four decimal places",
+    "computed_relative_errors_percent": "three significant figures"
+  },
+  "figure2": "All 60 time steps for both schemes; 17 s Pade[2/3] is 7.523531e-9 in the current manuscript.",
+  "figure3": "Profiles at 101 positions; t90 at 81 gradations from -2 to 2. Stored coordinates have nine decimal places."
+}
